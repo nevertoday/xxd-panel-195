@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 195｜Archival Montage with One Bright Accent: picks a few key people, objects, buildings or details from a photo and re-edits them around one central anchor into an archival montage of crops, overlays, see-through layers and shifts of scale, with double-exposure imagery inside the subject's outline. Map outlines, routes, coordinates, place names, archive marks and captions are added only where they help the story. Everything is black and white, warm grey, smoky brown and faded cream with old-photo grain, light scratches and halftone, except one bright colour lifted from the photo and placed on a garment, object, route node or title detail. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-195 or asks for archival photomontage, double-exposure history collage or single-accent monochrome montage from a photo.",
-  "short_description": "一抹亮色历史蒙太奇：把照片重编成黑白暖灰的档案影像蒙太奇，配地图坐标，只留一抹原图亮色",
+  "short_description": "人影嵌风景·局部留色·私人影集：把照片重编成黑白暖灰的档案影像蒙太奇，配地图坐标，只留一抹原图亮色",
   "zh-CN": {
-    "name": "一抹亮色历史蒙太奇",
+    "name": "人影嵌风景·局部留色·私人影集",
+    "old_name": "一抹亮色历史蒙太奇",
+    "open": "摸上去毛糙糙的旧纸面上，撕边小照用胶带粘着。人影里装着原图风景，灰白底上留着一抹亮色。",
+    "points": [
+      {
+        "title": "细鱼竿挑松了上半张",
+        "text": "栈桥钓鱼那张，左上排着「Along the Same Sea」。细鱼竿斜指向右上，划过大片浅纸，上半张很松很轻。底下深黑的防波堤垫着，重量全坠在下半截。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "晚霞色替标题牵了线",
+        "text": "天台日落那张，原图的橙红不光涂在图里。人影里的夕阳留着它，左上后两行大字也刷上了它。左边的字和右边的人影，就这么连成了一气。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "整体以黑白、暖灰和旧纸色为主，只从原图留一种亮色。别大面积铺开，落到小物件或标题上。这样碎图再多也不乱。",
+    "trick_prompt": "旧纸底档案拼贴，主体轮廓内做双重曝光，配撕边小照、胶带与地图标记；黑白暖灰烟褐为主，留原图一抹亮色点缀局部。",
+    "when": "背景开阔、带亮色物件的旅行照：海边钓鱼的背影，或泳池边坐着的人和黄毛巾。",
     "tagline": "把照片重新剪辑成一段黑白暖灰的档案影像蒙太奇，只留一抹原图里的亮色。",
     "look": "从照片中挑出少量关键的人、物、建筑或细节，以一个主体为核心，用裁切、叠置、透叠和尺度变化重新组织成一段档案影像蒙太奇；主体轮廓里可以叠进环境或记忆片段，像双重曝光。周围按需加入地图轮廓、路径、坐标、地名、档案标记或时间痕迹，配少量标题和档案式小注释。整体是黑白、暖灰、烟褐和褪色米白，带旧照片颗粒、纸纤维、轻微划痕和印刷网点；唯一的例外是一抹从原图取来的亮色，落在衣服、物件、路线节点或标题细节上。留白很多，元素有主有次，不平均拼贴。",
     "traits": [
