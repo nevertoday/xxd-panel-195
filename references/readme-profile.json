@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 195｜Archival Montage with One Bright Accent: picks a few key people, objects, buildings or details from a photo and re-edits them around one central anchor into an archival montage of crops, overlays, see-through layers and shifts of scale, with double-exposure imagery inside the subject's outline. Map outlines, routes, coordinates, place names, archive marks and captions are added only where they help the story. Everything is black and white, warm grey, smoky brown and faded cream with old-photo grain, light scratches and halftone, except one bright colour lifted from the photo and placed on a garment, object, route node or title detail. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-195 or asks for archival photomontage, double-exposure history collage or single-accent monochrome montage from a photo.",
+  "skill_description": "XXD Panel 195｜Scenery in a Silhouette · Selective Colour · Personal Album: picks a few key people, objects, buildings or details from a photo and re-edits them around one central anchor into an archival montage of crops, overlays, see-through layers and shifts of scale, with double-exposure imagery inside the subject's outline. Map outlines, routes, coordinates, place names, archive marks and captions are added only where they help the story. Everything is black and white, warm grey, smoky brown and faded cream with old-photo grain, light scratches and halftone, except one bright colour lifted from the photo and placed on a garment, object, route node or title detail. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-195 or asks for archival photomontage, double-exposure history collage or single-accent monochrome montage from a photo.",
   "short_description": "人影嵌风景·局部留色·私人影集：把照片重编成黑白暖灰的档案影像蒙太奇，配地图坐标，只留一抹原图亮色",
   "zh-CN": {
     "name": "人影嵌风景·局部留色·私人影集",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Archival Montage with One Bright Accent",
+    "name": "Scenery in a Silhouette · Selective Colour · Personal Album",
+    "old_name": "Archival Montage with One Bright Accent",
+    "open": "The old paper looks rough to the touch, with small photos with torn edges stuck down with tape. The original scenery sits inside a person's silhouette, with a single bright colour against the grey-white background.",
+    "points": [
+      {
+        "title": "A fine fishing rod opens up the upper half",
+        "text": "The pier fishing image has “Along the Same Sea” set at the upper left. A fine fishing rod points diagonally to the upper right, crossing a broad stretch of pale paper; the top half feels open and light. Below, the deep black breakwater anchors the composition, keeping its weight in the lower half.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "Sunset colour links the title",
+        "text": "In the rooftop sunset image, the original orange-red reaches beyond the picture. The sunset inside the person's silhouette keeps its orange-red colour, as do the last two large lines of the title at the upper left. The lettering on the left and the silhouette on the right are visually connected.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "Keep the palette mostly black and white, warm grey and old-paper tones, and carry over just one bright colour from the original image. Don't spread it across a large area; use it on a small object or in the title. That keeps even a collage with lots of fragments from feeling cluttered.",
+    "trick_prompt": "Archival collage on old paper, double exposure inside the subject's silhouette, with small torn-edge photos, tape and map markers; mostly black and white, warm grey and muted sepia, with one bright colour from the original image kept as a local accent.",
+    "when": "Travel photos with open backgrounds and a bright-coloured object: a person fishing by the sea, seen from behind, or someone seated by a swimming pool with a yellow towel.",
     "tagline": "Re-edits a photo into a black, white and warm-grey archival montage that keeps just one bright colour from it.",
     "look": "A few key people, objects, buildings or details are picked from your photo and, around one central subject, reorganised into an archival photo montage through cropping, layering, see-through overlaps and changes of scale; scenes or memory fragments can be laid inside the subject's outline like a double exposure. Map outlines, routes, coordinates, place names, archive marks or traces of time are added where they help, with a few titles and small archive-style notes. Everything is black and white, warm grey, smoky brown and faded cream, with old-photo grain, paper fibre, light scratches and halftone dots; the one exception is a single bright colour taken from the photo, placed on a garment, an object, a point on a route or a detail of the title. There is plenty of whitespace and a clear hierarchy rather than an even collage.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "一色が光る歴史モンタージュ",
-    "tagline": "写真を白黒と暖かいグレーのアーカイブ写真モンタージュに編み直し、元の写真の明るい一色だけを残します。",
+    "name": "風景を宿す人影・部分着彩・個人の写真アルバム",
+    "old_name": "一色が光る歴史モンタージュ",
+    "open": "ざらりとした古い紙の上に、ちぎった縁の小さな写真がテープで貼られています。人影には元写真の風景が重なり、灰白色の地にひと筋の明るい色が残っています。",
+    "points": [
+      {
+        "title": "細い釣り竿が上半分に余白をつくる",
+        "text": "桟橋で釣りをする絵では、左上に「Along the Same Sea」の文字が並んでいます。細い釣り竿が右上へ斜めに伸び、広く淡い紙の上を横切るので、上半分がゆったりと軽く見えます。下には深い黒の防波堤がどっしりと控え、重みは下半分に集まっています。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "夕焼け色がタイトルと人影をつなぐ",
+        "text": "屋上の日没の絵では、元の写真の赤みのあるオレンジ色が写真の中だけでなく、人影の中の夕日にも残っています。左上のタイトルの後半2行も、同じ色で彩られています。左の文字と右の人影が、ひと続きにつながって見えます。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "全体を白黒、暖かみのある灰色、古い紙の色でまとめ、元写真から明るい色を1色だけ残します。広い面には塗らず、小物やタイトルに置きます。そうすると、断片がいくつあっても画面が散らかりません。",
+    "trick_prompt": "古い紙を使ったアーカイブ風コラージュ、主体のシルエットの内側に二重露光、ちぎった縁の小さな写真、テープ、地図の目印。白黒、暖かみのある灰色、スモーキーブラウンを基調に、元写真の明るい色を1色だけ差し色として残す。",
+    "when": "背景が広く、明るい色の物が写った旅行写真に向いています。海辺で釣りをする人の後ろ姿や、プールサイドに座る人と黄色いタオルの写真などです。",
+    "tagline": "写真を白黒と暖かみのあるグレーのアーカイブ風フォトモンタージュに組み直し、元の写真から明るい色を差し色としてひとつだけ残します。",
     "look": "写真から鍵になる人、物、建物、細部を少しだけ選び、一つの主役を軸に、切り取り、重ね、透かし、縮尺の変化でアーカイブ写真のモンタージュに組み直します。主役の輪郭の中に風景や記憶の断片を重ね、二重露光のように見せることもあります。周りには必要に応じて地図の輪郭、道筋、座標、地名、アーカイブの記号、時間の痕跡を加え、少しの見出しとアーカイブ風の小さな注記を添えます。全体は白黒、暖かいグレー、スモークブラウン、退色した生成りで、古い写真の粒子、紙の繊維、軽い擦り傷、網点があります。唯一の例外が写真から取った明るい一色で、服、物、道筋の節目、見出しの細部などに置かれます。余白は広く、要素には主従があり、均等に並べたコラージュにはしません。",
     "traits": [
-      "アーカイブ写真コラージュ",
+      "アーカイブ風フォトモンタージュ",
       "二重露光",
       "地図と座標",
-      "白黒と暖灰",
-      "一点の明るい色"
+      "白黒と暖かみのあるグレー",
+      "ひと筋の明るい色"
     ],
     "good": [
       "物語や時代の気配がある人物や場所：古い街並み、駅、波止場、古い写真の中の一人",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "하나의 밝은 강조색을 둔 역사 몽타주",
-    "tagline": "사진을 흑백과 따뜻한 회색의 아카이브 사진 몽타주로 다시 엮고, 원본의 밝은 색 하나만 남깁니다.",
+    "name": "풍경을 품은 인물 · 부분 포인트 채색 · 개인 사진집",
+    "old_name": "하나의 밝은 강조색을 둔 역사 몽타주",
+    "open": "손끝에 까슬하게 닿는 낡은 종이 위에, 가장자리를 찢은 작은 사진이 테이프로 붙어 있어요. 인물의 실루엣 안에는 원본 풍경이 들어 있고, 회백색 바탕에는 밝은 색 한 점이 남아 있어요.",
+    "points": [
+      {
+        "title": "가느다란 낚싯대가 위쪽에 여백을 만들어요",
+        "text": "바다로 뻗은 잔교에서 낚시하는 그림에는 왼쪽 위에 'Along the Same Sea'가 놓여 있어요. 가느다란 낚싯대가 오른쪽 위를 비스듬히 가리키며 넓은 종이 면을 가로질러, 화면 위쪽에 여유롭고 가벼운 느낌을 줘요. 아래쪽에는 짙고 검은 방파제가 받치고 있어 무게가 화면 아래에 실려요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "노을빛이 제목까지 이어져요",
+        "text": "옥상 일몰 그림에서는 원본의 붉은 주황빛이 사진 안에만 칠해져 있지 않아요. 인물 실루엣 속 노을에도 그 색이 남아 있고, 왼쪽 위 제목의 아래 두 줄에도 같은 색을 입혔어요. 왼쪽 글자와 오른쪽 인물 실루엣이 이렇게 하나로 이어져요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "전체는 흑백과 따뜻한 회색, 낡은 종이색을 중심으로 잡고 원본에서 밝은 색 하나만 남겨요. 넓게 칠하지 말고 작은 물건이나 제목에 찍듯 넣어요. 그러면 조각난 이미지가 많아도 어수선해지지 않아요.",
+    "trick_prompt": "낡은 종이 바탕의 아카이브 콜라주, 핵심 피사체의 윤곽 안에 이중 노출, 가장자리를 찢은 작은 사진과 테이프, 지도 표식 추가; 흑백과 따뜻한 회색, 스모키 브라운을 중심으로 하고 원본의 밝은 색 한 점을 부분적으로 남김.",
+    "when": "배경이 탁 트이고 밝은 색 물건이 있는 여행 사진에 어울려요. 바닷가에서 낚시하는 뒷모습이나, 수영장 옆에 앉은 사람과 노란 수건 사진이 좋아요.",
+    "tagline": "사진을 흑백과 따뜻한 회색 톤의 아카이브 포토몽타주로 다시 엮고, 원본의 밝은 색 한 점만 남겨요.",
     "look": "사진에서 핵심이 되는 사람, 사물, 건물, 디테일을 조금만 골라 하나의 주인공을 중심으로 자르기, 겹치기, 비쳐 보이기, 크기 변화를 통해 아카이브 사진 몽타주로 다시 엮습니다. 주인공 윤곽 안에 풍경이나 기억의 조각을 겹쳐 이중 노출처럼 보이게 할 수도 있습니다. 주변에는 필요할 때만 지도 윤곽, 경로, 좌표, 지명, 아카이브 표시, 시간의 흔적을 더하고 몇 개의 제목과 아카이브식 작은 주석을 붙입니다. 전체는 흑백, 따뜻한 회색, 스모크 브라운, 바랜 미색이며 옛 사진의 입자, 종이 섬유, 가벼운 긁힘, 망점이 있습니다. 유일한 예외는 사진에서 가져온 밝은 색 하나로, 옷, 물건, 경로의 한 지점, 제목의 디테일에 놓입니다. 여백이 넓고 요소 사이에 주종이 분명해 고르게 늘어놓은 콜라주가 되지 않습니다.",
     "traits": [
-      "아카이브 사진 콜라주",
+      "아카이브 포토몽타주",
       "이중 노출",
       "지도와 좌표",
       "흑백과 따뜻한 회색",
-      "밝은 색 하나"
+      "밝은 색 한 점"
     ],
     "good": [
       "이야기나 시대감이 있는 인물과 장소: 옛 거리, 기차역, 부두, 옛 사진 속 한 사람",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "مونتاج أرشيفي بلمسة مضيئة واحدة",
-    "tagline": "يعيد تحرير الصورة في مونتاج أرشيفي بالأبيض والأسود والرمادي الدافئ، لا يحتفظ منها إلا بلون زاهٍ واحد.",
+    "name": "صورة ظلية تضم مشهداً · تلوين جزئي بلمسات لونية · ألبوم شخصي",
+    "old_name": "مونتاج أرشيفي بلمسة مضيئة واحدة",
+    "open": "على ورق قديم خشن الملمس، تُثبَّت صور صغيرة ممزقة الحواف بشريط لاصق. داخل الصورة الظلية للشخص يظهر مشهد الصورة الأصلية، وعلى أرضية رمادية مائلة إلى البياض تبقى لمسة واحدة من لون زاهٍ.",
+    "points": [
+      {
+        "title": "قصبة رفيعة تخفف ازدحام أعلى الصورة",
+        "text": "في مشهد الصيد على الرصيف، تصطف عبارة «Along the Same Sea» في أعلى اليسار. تشير قصبة الصيد الرفيعة قطرياً إلى أعلى اليمين، وتعبر مساحة واسعة من الورق الفاتح، فيبدو النصف العلوي خفيفاً ومفتوحاً. وفي الأسفل تسند التكوين كتلة حاجز الأمواج الداكنة، فيتركز الثقل كله في النصف السفلي.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "لون الغروب يمتد إلى العنوان",
+        "text": "في مشهد الغروب على سطح المبنى، لا يظهر اللون البرتقالي المحمر من الصورة الأصلية داخل الصورة وحدها. تحتفظ به الشمس داخل الصورة الظلية للشخص، وتظهر به أيضاً كلمات السطرين الأخيرين من العنوان أعلى اليسار. هكذا يتصل النص على اليسار بصورة الشخص على اليمين.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "يغلب على العمل الأسود والأبيض والرمادي الدافئ ولون الورق القديم، ولا يُحتفظ من الصورة الأصلية إلا بلون زاهٍ واحد. لا تملأ به مساحة كبيرة؛ اجعله على غرض صغير أو في العنوان. بهذه الطريقة، لا تربك كثرة القصاصات المشهد.",
+    "trick_prompt": "كولاج أرشيفي على أرضية من ورق قديم، تعريض مزدوج داخل حدود الشكل الرئيسي، مع صور صغيرة ممزقة الحواف وشريط لاصق وعلامات على خريطة؛ يغلب عليه الأسود والأبيض والرمادي الدافئ والبني الدخاني، مع لمسة واحدة من لون الصورة الأصلية لتزيين مواضع محددة.",
+    "when": "صور سفر ذات خلفية مفتوحة وغرض زاهٍ اللون: شخص يصطاد السمك عند البحر ويظهر من الخلف، أو شخص جالس قرب مسبح مع منشفة صفراء.",
+    "tagline": "يحوّل الصورة إلى مونتاج فوتوغرافي أرشيفي بالأبيض والأسود والرمادي الدافئ، ويُبقي منها لمسة واحدة من لونها الزاهي.",
     "look": "يُنتقى من صورتك قليل من الأشخاص أو الأشياء أو المباني أو التفاصيل الأساسية، ويُعاد تنظيمها حول عنصر مركزي واحد في مونتاج أرشيفي عبر القص والتراكب والشفافية وتغيير الأحجام؛ ويمكن أن توضع داخل حدود العنصر مشاهد أو شذرات من الذاكرة كأنها تعريض مزدوج. تُضاف عند الحاجة حدود خرائط ومسارات وإحداثيات وأسماء أماكن وعلامات أرشيفية أو آثار للزمن، مع عناوين قليلة وملاحظات صغيرة بطابع أرشيفي. كل شيء بالأبيض والأسود والرمادي الدافئ والبني الدخاني والكريمي الباهت، مع حبيبات الصور القديمة وألياف الورق وخدوش خفيفة ونقاط الطباعة النصفية؛ والاستثناء الوحيد لون زاهٍ واحد مأخوذ من الصورة، يوضع على ثوب أو شيء أو نقطة على مسار أو تفصيل في العنوان. الفراغ واسع والتراتب واضح، لا كولاج متساوي التوزيع.",
     "traits": [
-      "مونتاج أرشيفي",
+      "كولاج أرشيفي",
       "تعريض مزدوج",
       "خرائط وإحداثيات",
-      "أبيض وأسود ورمادي دافئ",
-      "لون زاهٍ واحد"
+      "أسود وأبيض ورمادي دافئ",
+      "لمسة واحدة من لون زاهٍ"
     ],
     "good": [
       "أشخاص وأماكن لها حكاية أو روح حقبة: شوارع قديمة، محطات، أرصفة موانئ، شخص في صورة قديمة",

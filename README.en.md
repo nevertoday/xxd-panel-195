@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 195｜Archival Montage with One Bright Accent
+# XXD Panel 195｜Scenery in a Silhouette · Selective Colour · Personal Album
 
 **Re-edits a photo into a black, white and warm-grey archival montage that keeps just one bright colour from it.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The old paper looks rough to the touch, with small photos with torn edges stuck down with tape. The original scenery sits inside a person's silhouette, with a single bright colour against the grey-white background.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="A fine fishing rod opens up the upper half"><br><strong>A fine fishing rod opens up the upper half</strong><br>The pier fishing image has “Along the Same Sea” set at the upper left. A fine fishing rod points diagonally to the upper right, crossing a broad stretch of pale paper; the top half feels open and light. Below, the deep black breakwater anchors the composition, keeping its weight in the lower half.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Sunset colour links the title"><br><strong>Sunset colour links the title</strong><br>In the rooftop sunset image, the original orange-red reaches beyond the picture. The sunset inside the person's silhouette keeps its orange-red colour, as do the last two large lines of the title at the upper left. The lettering on the left and the silhouette on the right are visually connected.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Keep the palette mostly black and white, warm grey and old-paper tones, and carry over just one bright colour from the original image. Don't spread it across a large area; use it on a small object or in the title. That keeps even a collage with lots of fragments from feeling cluttered.
+
+Copy this line:
+
+> Archival collage on old paper, double exposure inside the subject's silhouette, with small torn-edge photos, tape and map markers; mostly black and white, warm grey and muted sepia, with one bright colour from the original image kept as a local accent.
+
+**When to use it:** Travel photos with open backgrounds and a bright-coloured object: a person fishing by the sea, seen from behind, or someone seated by a swimming pool with a yellow towel.
+
+**Formerly:** Archival Montage with One Bright Accent<br>**Keywords:** Archival photomontage · Double exposure · Maps and coordinates · Black, white and warm grey · One bright accent
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 195 prompt.
 
-- **What it looks like:** A few key people, objects, buildings or details are picked from your photo and, around one central subject, reorganised into an archival photo montage through cropping, layering, see-through overlaps and changes of scale; scenes or memory fragments can be laid inside the subject's outline like a double exposure. Map outlines, routes, coordinates, place names, archive marks or traces of time are added where they help, with a few titles and small archive-style notes. Everything is black and white, warm grey, smoky brown and faded cream, with old-photo grain, paper fibre, light scratches and halftone dots; the one exception is a single bright colour taken from the photo, placed on a garment, an object, a point on a route or a detail of the title. There is plenty of whitespace and a clear hierarchy rather than an even collage.
-- **Keywords:** Archival photomontage · Double exposure · Maps and coordinates · Black, white and warm grey · One bright accent
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
